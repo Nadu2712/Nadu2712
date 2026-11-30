@@ -53,17 +53,6 @@ A passionate and results-driven **Software Engineer** from Sri Lanka, specializi
 ![YOLO](https://img.shields.io/badge/YOLO-Achievement-orange?style=for-the-badge)
 ![Quickdraw](https://img.shields.io/badge/Quickdraw-Achievement-blue?style=for-the-badge)
 
-## 🔗 Let's Connect
-
-<p align="left">
-  <a href="www.linkedln.com/in/nadushanth-sathishkumar9ba1281b7">
-    <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" />
-  </a>
-  <a href="mailto:snadushanth2000@gmail.com">
-    <img src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white" />
-  </a>
-</p>
-
 <p align="center"> 
   <img src="https://komarev.com/ghpvc/?username=Nadu2712&label=Profile%20Views&color=0e75b6&style=flat" alt="Nadu2712" /> 
 </p>
