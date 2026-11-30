@@ -12,7 +12,6 @@ A passionate and results-driven **Software Engineer** from Sri Lanka, specializi
 - 🌱 **I’m currently exploring:** Advanced Cloud Architecture
 - 👯 **I’m looking to collaborate on:** Open-source projects in FinTech or AI-based solutions
 - 💬 **Ask me about:** Backend Development, API Design, System Performance, and Java Spring Boot
-- 📫 **How to reach me:** snadushanth2000@gmail.com | www.linkedln.com/in/nadushanth-sathishkumar9ba1281b7 | +94 76 799 9060
 
 ---
 
